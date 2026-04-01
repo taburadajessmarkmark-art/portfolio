@@ -1,0 +1,171 @@
+{% extends 'portfolio/base.html' %}
+{% load static %}
+
+{% block title %}About — Jessmark Taburada{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="page-hero-glow"></div>
+    <div class="section-container">
+        <div class="page-hero-content">
+            <span class="section-tag">Get to know me</span>
+            <h1>About <span class="highlight">Me</span></h1>
+            <p>A passionate developer and student from Negros Oriental, Philippines.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about-section">
+    <div class="section-container">
+        <div class="about-grid">
+            <div class="about-visual">
+                <div class="about-img-wrapper">
+                    <img src="{% static 'portfolio/images/profile.jpeg' %}" alt="Jessmark Taburada" class="about-img">
+                    <div class="about-img-accent"></div>
+                </div>
+
+                <div class="about-info-card">
+                    <div class="info-row">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <span class="info-label">Full Name</span>
+                            <span class="info-value">Jessmark C. Taburada</span>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <i class="fas fa-university"></i>
+                        <div>
+                            <span class="info-label">University</span>
+                            <span class="info-value">NORSU</span>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Negros Oriental, PH</span>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="info-label">Email</span>
+                            <span class="info-value">taburadajessmarkmark@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="section-tag">My Story</span>
+                <h2>Building the Future, <span class="highlight">One Line at a Time</span></h2>
+
+                <p>Hey! I'm Jessmark, a Computer Science student at <strong>Negros Oriental State University (NORSU)</strong> with a deep passion for programming and web development.</p>
+
+                <p>My journey into coding started with Python — and I quickly fell in love with how clean and powerful the language is. Since then, I've been expanding my skills into web development using the <strong>Django framework</strong>, building full-stack applications with clean code and thoughtful design.</p>
+
+                <p>I believe in continuous learning. Every day I strive to improve my craft, whether through online courses, personal projects, or studying real-world applications of technology.</p>
+
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <i class="fas fa-code"></i>
+                        <div>
+                            <strong>Hands-on Python</strong>
+                            <span>Data structures, OOP, automation</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-globe"></i>
+                        <div>
+                            <strong>Django Web Dev</strong>
+                            <span>MVT architecture, REST APIs</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <strong>Active Learner</strong>
+                            <span>Certifications & online courses</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <div>
+                            <strong>Problem Solver</strong>
+                            <span>Analytical & creative thinking</span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="{% url 'contact' %}" class="btn btn-primary">
+                    <i class="fas fa-paper-plane"></i> Work With Me
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="education-section">
+    <div class="section-container">
+        <div class="section-header">
+            <span class="section-tag">Background</span>
+            <h2 class="section-title">Education & <span class="highlight">Experience</span></h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2022 — Present</div>
+                    <h3>Bachelor of Science in Computer Science</h3>
+                    <p class="timeline-org"><i class="fas fa-university"></i> Negros Oriental State University (NORSU)</p>
+                    <p>Studying core computer science concepts including data structures, algorithms, database management, software engineering, and web development.</p>
+                    <div class="timeline-tags">
+                        <span>CS Fundamentals</span>
+                        <span>Algorithms</span>
+                        <span>Web Dev</span>
+                    </div>
+                </div>
+            </div>
+
+           <div class="timeline-item">
+    <div class="timeline-dot"></div>
+    <div class="timeline-content">
+        <div class="timeline-date">2024</div>
+        <h3>Python Skill Up — GeeksforGeeks</h3>
+        <p class="timeline-org"><i class="fas fa-certificate"></i> GeeksforGeeks × Nation Skill Up</p>
+        <p>Completed a comprehensive Python course covering fundamentals, OOP, data structures, file handling, and problem solving.</p>
+
+        <!-- Certificate Image -->
+        <div class="timeline-img">
+            <img src="{% static 'portfolio/images/certificate.jpeg' %}" alt="Python Certificate" class="certificate-img">
+        </div>
+
+        <div class="timeline-tags">
+            <span>Python</span>
+            <span>OOP</span>
+            <span>Certified</span>
+        </div>
+    </div>
+</div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2023 — 2024</div>
+                    <h3>Django & Web Development Training</h3>
+                    <p class="timeline-org"><i class="fas fa-laptop-code"></i> Self-directed Learning</p>
+                    <p>Studied Django framework through tutorials and courses, learning MVT architecture, URL routing, models, views, templates, and forms.</p>
+                    <div class="timeline-tags">
+                        <span>Django</span>
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
